@@ -9,8 +9,8 @@
         "main/jq"
     ],
     "url": [
-        "https://github.com/georgemandis/eng-leader-tools/archive/refs/tags/v0.3.4.tar.gz",
-        "https://github.com/georgemandis/eng-leader-tools/releases/download/v0.3.4/eng-mcp-v0.3.4-windows-x86_64.zip"
+        "https://less.software/dl/eng-leader-tools/v0.3.4/source.tar.gz",
+        "https://less.software/dl/eng-leader-tools/v0.3.4/eng-mcp-v0.3.4-windows-x86_64.zip"
     ],
     "hash": [
         "5f7b8e712e22222bb8af4b79983431b31af132e61b15acc40bb14d23714aff8f",
@@ -26,8 +26,8 @@
     },
     "autoupdate": {
         "url": [
-            "https://github.com/georgemandis/eng-leader-tools/archive/refs/tags/v$version.tar.gz",
-            "https://github.com/georgemandis/eng-leader-tools/releases/download/v$version/eng-mcp-v$version-windows-x86_64.zip"
+            "https://less.software/dl/eng-leader-tools/v$version/source.tar.gz",
+            "https://less.software/dl/eng-leader-tools/v$version/eng-mcp-v$version-windows-x86_64.zip"
         ]
     }
 }

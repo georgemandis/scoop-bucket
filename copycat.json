@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/georgemandis/copycat/releases/download/v0.4.5/copycat-v0.4.5-windows-x86_64.zip",
+            "url": "https://less.software/dl/copycat/v0.4.5/copycat-v0.4.5-windows-x86_64.zip",
             "hash": "94654d6d15be384e8f02ff9e4f57be89c8ac479732cc37e69100953a37a374ed"
         }
     },
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/georgemandis/copycat/releases/download/v$version/copycat-v$version-windows-x86_64.zip"
+                "url": "https://less.software/dl/copycat/v$version/copycat-v$version-windows-x86_64.zip"
             }
         },
         "extract_dir": "copycat-v$version-windows-x86_64"
