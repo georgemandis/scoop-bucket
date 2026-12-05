@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/georgemandis/whereami/releases/download/v0.4.0/whereami-v0.4.0-windows-x86_64.zip",
+            "url": "https://less.software/dl/whereami/v0.4.0/whereami-v0.4.0-windows-x86_64.zip",
             "hash": "07d419ea086ac03f1361a07c87c290744973a1f9e8c6ed719d854bd1dd4a6212"
         }
     },
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/georgemandis/whereami/releases/download/v$version/whereami-v$version-windows-x86_64.zip"
+                "url": "https://less.software/dl/whereami/v$version/whereami-v$version-windows-x86_64.zip"
             }
         },
         "extract_dir": "whereami-v$version-windows-x86_64"

@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/georgemandis/fulton/releases/download/v0.3.2/fulton-v0.3.2-windows-x86_64.zip",
+            "url": "https://less.software/dl/fulton/v0.3.2/fulton-v0.3.2-windows-x86_64.zip",
             "hash": "de59ee4ed00dc2f478b8ea8bcce1540c013834bfa4996aeb3b2f53eeb29e87d3"
         }
     },
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/georgemandis/fulton/releases/download/v$version/fulton-v$version-windows-x86_64.zip"
+                "url": "https://less.software/dl/fulton/v$version/fulton-v$version-windows-x86_64.zip"
             }
         },
         "extract_dir": "fulton-v$version-windows-x86_64"

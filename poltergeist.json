@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/georgemandis/poltergeist/releases/download/v0.2.1/poltergeist-v0.2.1-windows-x86_64.zip",
+            "url": "https://less.software/dl/poltergeist/v0.2.1/poltergeist-v0.2.1-windows-x86_64.zip",
             "hash": "7e0d41deaba0c3347d980b5807f5a9be98e320bf7b659de9485ceb23e703d827"
         }
     },
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/georgemandis/poltergeist/releases/download/v$version/poltergeist-v$version-windows-x86_64.zip",
+                "url": "https://less.software/dl/poltergeist/v$version/poltergeist-v$version-windows-x86_64.zip",
                 "extract_dir": "poltergeist-v$version-windows-x86_64"
             }
         }

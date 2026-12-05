@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/georgemandis/patui/releases/download/v0.3.0/patui-v0.3.0-windows-x86_64.zip",
+            "url": "https://less.software/dl/patui/v0.3.0/patui-v0.3.0-windows-x86_64.zip",
             "hash": "0aa75de5668bdd57a48f8880eabc8b06b7d9ee37d46d224d89678995f59b2ae9"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/georgemandis/patui/releases/download/v$version/patui-v$version-windows-x86_64.zip"
+                "url": "https://less.software/dl/patui/v$version/patui-v$version-windows-x86_64.zip"
             }
         },
         "extract_dir": "patui-v$version-windows-x86_64"

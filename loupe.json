@@ -5,7 +5,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/georgemandis/loupe/releases/download/v0.6.1/loupe-v0.6.1-windows-x86_64.zip",
+            "url": "https://less.software/dl/loupe/v0.6.1/loupe-v0.6.1-windows-x86_64.zip",
             "hash": "3bc42d60970d963d34a28e7056d0a373b490c35d86bfef79d6131a98d3dcee19"
         }
     },
@@ -15,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/georgemandis/loupe/releases/download/v$version/loupe-v$version-windows-x86_64.zip"
+                "url": "https://less.software/dl/loupe/v$version/loupe-v$version-windows-x86_64.zip"
             }
         },
         "extract_dir": "loupe-v$version-windows-x86_64"
